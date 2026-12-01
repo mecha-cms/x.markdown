@@ -10,7 +10,7 @@ function page__content($content) {
 }
 
 function page__description($description) {
-    return \fire(__NAMESPACE__ . "\\page__title", [$description], $this);
+    return \hit(__NAMESPACE__ . "\\page__title", [$description], $this);
 }
 
 function page__title($title) {
