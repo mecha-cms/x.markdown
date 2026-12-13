@@ -7,9 +7,6 @@ namespace x\page\from\x {
     function md($content) {
         return txt($content);
     }
-    function mkd($content) {
-        return md($content);
-    }
 }
 
 namespace x\page\to\x {
@@ -18,8 +15,5 @@ namespace x\page\to\x {
     }
     function md($content) {
         return txt($content);
-    }
-    function mkd($content) {
-        return md($content);
     }
 }

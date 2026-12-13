@@ -23,7 +23,7 @@ function page__title($title) {
 }
 
 function page__type($type) {
-    if (false !== \strpos(',markdown,md,mkd,', ',' . ($this->file->x() ?? \P) . ',')) {
+    if (false !== \strpos(',markdown,md,', ',' . ($this->file->x() ?? \P) . ',')) {
         return 'Markdown';
     }
     return $type;
