@@ -7,7 +7,7 @@ author: Taufik Nurrohman
 type: Markdown
 links:
   - https://github.com/taufik-nurrohman/markdown
-  - https://www.rfc-editor.org/rfc/rfc7763.html
+  - https://www.rfc-editor.org/rfc/rfc7763
 version: 4.0.0
 ...
 
