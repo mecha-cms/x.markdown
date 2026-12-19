@@ -45,7 +45,7 @@ namespace x\markdown {
         }
         return "" !== $s ? $s : null;
     }
-    \From::_('markdown', __NAMESPACE__ . "\\from");
+    \From::_('markdown', from(...));
 }
 
 namespace x\markdown\from {
